@@ -2,6 +2,11 @@
 
 A browser-first room and nature styling studio built with React, TypeScript, Vite and Three.js. This repository is a standalone front-end MVP; it does not require an account or backend to create and save designs.
 
+
+https://github.com/user-attachments/assets/c0d3650c-1c72-47ff-91d2-78632b69d81d
+
+
+
 ## Run locally
 
 Requirements: Node.js 20+ and npm.
